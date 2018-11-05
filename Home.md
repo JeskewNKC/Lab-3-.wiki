@@ -1,5 +1,5 @@
 Welcome to the Lab-3- wiki!
-'''python
+```python
 import numpy as np
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -77,4 +77,4 @@ plt.ylabel('loss')
 plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
-'''
+```
