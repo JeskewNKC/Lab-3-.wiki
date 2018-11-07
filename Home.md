@@ -82,3 +82,13 @@ plt.xlabel('epoch')
 plt.legend(['train', 'test'], loc='upper left')
 plt.show()
 ```
+
+Part 2
+
+Logistic Regression**
+In part 2 of this lab we implemented Logistic regression using IMDB Movie Review Sentiment data consisting of 25,000 highly polarized movie reviews labeled as good or bad.The main goal of this part was to implement logistic regression,test with different parameters and analyze results to check on which parameter offers better outcomes- in this case better accuracy.We loaded data, split it into test and training set. We then created a sequential model,passed different parameters to the convolutinal neural network model. We then did the summary visualization on the tensorboard.Then we fit the data, and did plots using matplotlib.pyplot library. And we finally analyze accuracy results based on different parameters. The summary code is as shown below:
+
+```python
+
+
+```
